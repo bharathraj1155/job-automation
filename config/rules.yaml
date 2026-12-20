@@ -1,0 +1,123 @@
+# Which jobs to look for, which to apply to, and how fast.
+
+browser:
+  name: brave                  # brave or chrome
+  executable: null             # path to brave.exe; found automatically when null
+  import_from_profile: Default # your Brave profile whose logins `import-brave` copies
+
+search:
+  keywords:
+    - AI Engineer
+    - Generative AI Engineer
+    - LLM Engineer
+    - Machine Learning Engineer
+    - AI/ML Engineer
+    - Python Developer
+    - Junior Data Scientist
+    # Added 2026-10-24 for wider reach (paid internships now allowed)
+    - AI Developer
+    - Prompt Engineer
+    - NLP Engineer
+    - AI Automation Engineer
+    - Data Scientist
+    - AI Intern
+    - Machine Learning Intern
+    - Data Science Intern
+  # "Anywhere" (your choice, 2026-10-26): one India-wide search per keyword, plus remote jobs.
+  # For specific cities instead, list them here, e.g. [Chennai, Bengaluru, Remote].
+  locations: [Anywhere, Remote]
+  experience_years: 0        # sent to the site's experience filter
+  posted_within_days: 30
+
+match:
+  # Score is 0-100: up to 30 for a title keyword, up to 70 for skills found in the job,
+  # plus 25 when a role match is open to freshers (0-x yrs, fresher, intern, trainee, entry level).
+  # A core role (title_include) open to freshers always scores at least 90.
+  min_score: 30
+
+  # Your core roles: 30 points when any of these appear in the job title.
+  title_include: [ai, ml, machine learning, llm, gen ai, genai, generative, nlp,
+                  data scientist, python, artificial intelligence, deep learning]
+
+  # Nearby roles you can also do: 15 points (only when no core keyword is in the title).
+  title_related: [software engineer, software developer, software engineering, software intern,
+                  sde, data analyst, data analytics, data engineer, data science, analytics engineer,
+                  automation engineer, backend developer, backend engineer, graduate engineer trainee,
+                  research engineer, computer vision]
+
+  # Rejects the job outright when any of these appear in the title.
+  title_exclude: [senior, sr, lead, principal, manager, architect, head, director,
+                  staff, vp, sales, marketing, recruiter, teacher, trainer,
+                  # non-technical roles that mention AI in the title
+                  community, content, writer, copywriter, business development, bde,
+                  telecaller, bpo, customer support, customer success, hr, human resources,
+                  annotator, data entry, voice process, tutor,
+                  growth intern, growth marketing, growth hacker, growth associate,
+                  lecturer, guest lecturer, faculty, professor, video editor, content operations,
+                  doctor, designer, subject matter expert, subject matter experts]
+  # Internships are allowed (paid only: see text_exclude). Add "intern" here to skip them all.
+
+  # Rejects the job when any of these appear anywhere in the title or description.
+  # Bonds are fine for you, so they are not excluded.
+  text_exclude: [unpaid, commission only, no stipend, without stipend, unpaid internship]
+
+  company_blacklist: []
+
+  # Rejects jobs whose stated minimum experience is above this.
+  max_required_years: 2
+
+  # Rejects jobs with these seniority levels (LinkedIn tags every job with one).
+  # LinkedIn's search ignores its experience filter, so this is where "fresher only" happens:
+  # Internship and Entry level pass; Associate (usually 2-5 years) and above are rejected.
+  exclude_seniority: [Associate, Mid-Senior level, Director, Executive]
+
+  # Jobs whose location mentions none of these are rejected. Empty: any location passes (your choice).
+  allowed_locations: []
+
+  # Jobs based abroad need a work visa, so they are skipped (unless the location also says India
+  # or Remote). Remove this list to apply abroad too.
+  exclude_locations: [united states, usa, united kingdom, uk, england, london, canada, australia,
+                      germany, france, netherlands, ireland, poland, spain, switzerland, sweden,
+                      singapore, malaysia, philippines, japan, dubai, abu dhabi, united arab emirates,
+                      uae, saudi arabia, qatar, kuwait, bahrain, oman]
+
+  # Skill weight that earns the full 70 skill points.
+  full_skill_weight: 10
+
+  skills:
+    - {name: Python, weight: 3}
+    - {name: LLM, weight: 3, aliases: [llms, large language model, large language models, gpt, openai, claude]}
+    - {name: Generative AI, weight: 3, aliases: [genai, gen ai, gen-ai]}
+    - {name: LangChain, weight: 2, aliases: [langgraph, llamaindex]}
+    - {name: Prompt Engineering, weight: 2, aliases: [prompt engineering, prompting]}
+    - {name: AI Agents, weight: 2, aliases: [agentic, ai agent, ai agents, multi-agent]}
+    - {name: RAG, weight: 2, aliases: [retrieval augmented generation, vector database, vector db, embeddings]}
+    - {name: Machine Learning, weight: 2, aliases: [ml, machine learning]}
+    - {name: Deep Learning, weight: 1, aliases: [deep learning, neural networks]}
+    - {name: TensorFlow, weight: 1}
+    - {name: Keras, weight: 1}
+    - {name: scikit-learn, weight: 1, aliases: [sklearn, scikit learn]}
+    - {name: NLP, weight: 1, aliases: [natural language processing]}
+    - {name: FastAPI, weight: 2}
+    - {name: REST API, weight: 1, aliases: [rest apis, restful, api integration, apis]}
+    - {name: SQL, weight: 1}
+    - {name: Docker, weight: 1}
+    - {name: Git, weight: 0.5, aliases: [github]}
+    - {name: Playwright, weight: 1, aliases: [selenium, test automation]}
+
+limits:
+  # Applications per day for each channel. Higher numbers raise the risk of an account ban.
+  # Raised on 2026-10-24 for an "apply as much as you can" run; still capped against bans.
+  per_site_daily:
+    naukri: 50
+    linkedin: 25
+    indeed: 30
+    foundit: 30
+    company_sites: 200   # raised from 25 on 2026-10-25 at your request
+  # Random pause, in seconds, between clicks and keystrokes.
+  action_delay_sec: [1.2, 3.5]
+  # Random pause, in seconds, between two applications.
+  application_delay_sec: [45, 120]
+  # How long to wait for you to solve a CAPTCHA or OTP before skipping the job.
+  # Short while you are away: an unsolved check just skips the job (retried next cycle).
+  challenge_timeout_sec: 120

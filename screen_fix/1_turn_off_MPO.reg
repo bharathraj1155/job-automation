@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Turns off Windows multi-plane overlay (MPO), a common cause of flicker with Intel graphics.
+; Restart the laptop after double-clicking this file. To undo, double-click 2_undo_MPO.reg.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm]
+"OverlayTestMode"=dword:00000005

@@ -1,0 +1,9 @@
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+# Personal details and resume
+config/profile.yaml
+config/answers.yaml
+*.pdf
+*.docx

@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; Puts multi-plane overlay (MPO) back to the Windows default. Restart after double-clicking.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm]
+"OverlayTestMode"=-

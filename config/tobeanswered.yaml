@@ -1,0 +1,453 @@
+# Questions the bot met and could not answer. Each job that asked one is skipped.
+#
+# Fill in `answer:` (for multiple-choice questions, copy one of the options). The next
+# time the bot loads its answers it moves the entry to answers.yaml and retries the job.
+# Leave it null to keep skipping such jobs.
+
+- question: Video 1 link
+  answer: null   # needs the user: no generative-AI video work or video links found in profile, resume or projects
+  seen_at: AI Creative Intern - Generative AI Video @ yourailens studios (company site)
+- question: Tell us about the shot that was hardest to get right
+  answer: null   # needs the user: asks about personal video/shot-making experience; none found in the evidence, so not invented
+  seen_at: AI Creative Intern - Generative AI Video @ yourailens studios (company site)
+- question: Hometown city
+  answer: null   # needs the user: hometown not in profile/resume (only current city Chennai)
+  seen_at: AI Labs Intern - Choose Your Project @ Urspayce, Inc. (company site)
+- question: Name as per Aadhar
+  answer: null   # needs the user: exact Aadhaar name is an ID detail not in the data
+  seen_at: Trainee @ Shai Global Analytics (company site)
+- question: Father Name as Per Aadhar
+  answer: null   # needs the user: family details not in the data
+  seen_at: Trainee @ Shai Global Analytics (company site)
+- question: Aadhar Card Number
+  answer: null   # needs the user: government ID number, never filled automatically
+  seen_at: Trainee @ Shai Global Analytics (company site)
+- question: Contact No.
+  answer: null
+  seen_at: AI / ML Intern @ Korvage Information Technology (company site)
+- question: Have you developed any AI/ML or Generative AI projects?
+  answer: null
+  options:
+  - 'yes'
+  - 'no'
+  seen_at: Artificial Intelligence Engineer @ Lamynaals Technologies (naukri)
+- question: Are you familiar with SQL and databases?
+  answer: null
+  seen_at: AI Engineer - Apprentice @ Vrize (naukri)
+- question: Have you performed any customizations
+  answer: null
+  options:
+  - 'Yes'
+  - 'No'
+  seen_at: Odoo Python Developer @ Sailotech (naukri)
+- question: Have you completed your graduation? (Yes, I am a pass-out / No, currently studying)
+  answer: null
+  options:
+  - Yes, I am a college pass-out
+  - No, I am currently studying
+  seen_at: Meta Ads, Shopify & AI Operations Executive (WFH - Graduates Only) @ Anuj Chopra (naukri)
+- question: Are you legally entitled to work in the country where the job is located?
+  answer: null
+  options:
+  - 'Yes'
+  - 'No'
+  seen_at: Associate Scientist @ ABB (naukri)
+- question: What is your full name?
+  answer: null
+  seen_at: Agentic AI Engineer Intern @ Anaxee Digital Runners (company site)
+- question: Resume
+  answer: null
+  seen_at: Agentic AI Engineer Intern @ Anaxee Digital Runners (company site)
+- question: Do you have any experience?
+  answer: null
+  options:
+  - Fresher
+  - 0-1
+  - More than 1 Year
+  seen_at: Associate Software Engineer | Fresher | Gurugram @ Niit Learning Systems (naukri)
+- question: What is your expected yearly gross total compensation for this position in your local currency (base plus any
+    variable pay)?
+  answer: null
+  seen_at: AI / ML Data Scientist I @ Nielsen (linkedin)
+- question: When would you be able to begin this position?
+  answer: null
+  options:
+  - Immediately
+  - Less than 1 month
+  - 1 – 2 months
+  - 2 – 3 months
+  - 3+ months
+  seen_at: AI / ML Data Scientist I @ Nielsen (linkedin)
+- question: What is your Current Base Location?
+  answer: null
+  options:
+  - Bangalore
+  - Gurgaon
+  - Hyderabad
+  - Mumbai
+  - Other Location
+  seen_at: AI / ML Data Scientist I @ Nielsen (linkedin)
+- question: What is your expected monthly internship stipend?
+  answer: null
+  seen_at: Intern - AI Engineer @ Neo Wealth and Asset Management (linkedin)
+- question: What was the most challenging technical problem you faced while building it, and how did you solve it? (Keep it
+    within 100 words.) ✱
+  answer: null
+  seen_at: Software Engineer, Intern @ Quizizz (company site)
+- question: Have you built anything using AI (LLMs, AI APIs, agents, etc.)? Share a project link and briefly explain what
+    you built and how you used AI. ✱
+  answer: null
+  seen_at: Software Engineer, Intern @ Quizizz (company site)
+- question: I consent to MeJuvante storing and processing my application data for this and comparable roles. I can withdraw
+    this consent at any time.
+  answer: null
+  seen_at: AI Delivery Intern @ Mejuvante (company site)
+- question: Why are you the right fit for this role?
+  answer: null
+  seen_at: Full Stack + AI - Intern @ mnr technologies global pvt ltd (company site)
+- question: Expected Yearly Salary (in Lacs ex 2,3,4)
+  answer: null
+  seen_at: Full Stack + AI - Intern @ mnr technologies global pvt ltd (company site)
+- question: I hereby agree that all the information submitted by me is true to the best of my knowledge and ability
+  answer: null
+  seen_at: AI Software Engineer Intern @ Roambee (company site)
+- question: Skills
+  answer: null
+  seen_at: Data Analytics Intern @ Geometriccae Engineering Services (company site)
+- question: Will you now or in the future require sponsorship for employment visa status (e.g., H-1B or other employment-based
+    visa sponsorship) to work legally in the United States? ✱
+  answer: null
+  seen_at: Associate Engineer @ Brillio (company site)
+- question: Answer
+  answer: null
+  seen_at: Data Analyst - NTaxy @ NON Stop Courier (company site)
+- question: OTP
+  answer: null
+  seen_at: Developer @ Movements Digital India P Ltd (company site)
+- question: Are you an Experienced? If Experienced Holding PF ?
+  answer: null
+  options:
+  - 'Yes'
+  - 'No'
+  seen_at: Python Developer @ Tvm Infotech (naukri)
+- question: How soon you can join us in case get selected? (mention in days)
+  answer: null
+  seen_at: Data Scientist @ SaveIN (linkedin)
+- question: How long will you be able to commit to this internship?
+  answer: null
+  options:
+  - 1 month
+  - 2 months
+  - 3 months
+  - 4 months
+  - 5 months
+  - 6 months
+  - 7 months
+  seen_at: Data Scientist Intern @ Carousell Group (linkedin)
+- question: 'Please provide details of your most recent internship : Company Role Duration (Months)'
+  answer: null
+  seen_at: Data Scientist Intern @ Carousell Group (linkedin)
+- question: Can you describe a project you worked on during your previous/current internship, including your contributions
+    and impact?
+  answer: null
+  seen_at: Data Scientist Intern @ Carousell Group (linkedin)
+- question: 'Voluntary Survey At Carousell Group, we believe everyone deserves to feel welcome and valued. To make sure our
+    workplace reflects that, we collect some voluntary demographic information. Sharing this information helps us build a
+    more inclusive environment for everyone – including you! Our company unequivocally provides equal employment opportunities,
+    irrespective of gender, ethnicity, age, religion or disabilities. We maintain a strict non-discrimination policy throughout
+    our documented 6-step hiring process. This includes loop interviews involving multiple interviewers to eliminate bias,
+    followed by a comprehensive debrief involving the hiring manager and all interviewers. Our hiring decisions are solely
+    based on meritocracy, with each interviewer''s evaluation clearly documented. Moreover, we are committed to skill-based
+    hiring, having taken the IMDA Employers’ Pledge for Skill-Based Hiring, ensuring fairness and inclusivity in our recruitment
+    practices. Providing this information is voluntary. Refusal to provide this information will not result in any adverse
+    treatment. Your response will be kept confidential, and used for the following purposes only: (a) reporting, and (b) help
+    us identify areas for improvement. It will not be reviewed by anyone involved in the hiring process. You will not be identifiable
+    from these reports.'
+  answer: null
+  options:
+  - Yes, I wish to participate in this voluntary survey.
+  - No, I do not wish to participate in this voluntary survey.
+  seen_at: Data Scientist Intern @ Carousell Group (linkedin)
+- question: Please specify your graduation status
+  answer: null
+  options:
+  - Graduated in 2026
+  - Currently pursuing your final year (2027 batch)
+  - Other
+  seen_at: QA Intern @ Kynhood (naukri)
+- question: 'X Profile / Other Socials:'
+  answer: null
+  seen_at: Python Developer (ML) @ parsewave (company site)
+- question: '* Available for 6 months interview?'
+  answer: null
+  seen_at: QA Intern @ Blue Machines Ai (company site)
+- question: '* Currently are you studing final year or you have compalted your college?'
+  answer: null
+  seen_at: QA Intern @ Blue Machines Ai (company site)
+- question: Professional Details
+  answer: null
+  seen_at: Data Analyst @ Cryptomize (company site)
+- question: Qualifications
+  answer: null
+  seen_at: Data Analyst @ Cryptomize (company site)
+- question: Which post do you want to apply for?
+  answer: null
+  seen_at: Data Analyst @ Cryptomize (company site)
+- question: Are you currently based in Bangalore?
+  answer: null
+  seen_at: Enterprise Applications Developer, Enterprise AI @ GitLab (company site)
+- question: Are you subject to any employment agreements and/or post-employment restrictions with your current employer or
+    a past employer?
+  answer: null
+  seen_at: Enterprise Applications Developer, Enterprise AI @ GitLab (company site)
+- question: Have you previously worked at or consulted for GitLab?
+  answer: null
+  seen_at: Enterprise Applications Developer, Enterprise AI @ GitLab (company site)
+- question: Preferred office?
+  answer: null
+  options:
+  - San Jose, CA
+  - Austin, TX
+  - Remote - US
+  - N/A
+  seen_at: Cloud Platform Engineer Intern (India) @ Sambanova Systems (company site)
+- question: Now or in the future will you need immigration assistance?
+  answer: null
+  seen_at: Cloud Platform Engineer Intern (India) @ Sambanova Systems (company site)
+- question: Please rate your level of proficiency with R.
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: Please rate your level of proficiency with the Pandas library in Python.
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: Please rate your level of proficiency with PostgreSQL.
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* What is your hometown? (District/State)'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* What was yourJEE advance rank?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Rate your proficiency in Python on a scale of 1 to 10?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Rate your proficiency in C++ and OOPs on a scale of 1 to 10?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Rate your understanding of the FIX (Financial Information Exchange) protocol on a scale of 1 to 10?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Rate your knowledge with FIX Algorithmic Trading Definition Language (ATDL) on a scale of 1 to 10?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Rate your familiarity with on scale of 1 to 10 with the following concept: - Order Types (e.g., limit, market,
+    stop) - Order Book Dynamics - Different asset classes (Equities, Futures, FX)'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Rate your familiarity on a scale of 1 to 10 with execution strategies such as VWAP, TWAP, and POV?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: '* Why are you interested in joining BestEx Research?'
+  answer: null
+  seen_at: Intern - FIX Onboarding Electronic Trading Engineer @ Bestex Research (company site)
+- question: Please select your visa type
+  answer: null
+  options:
+  - H1B
+  - F1 -OPT/CPT
+  - L1
+  - B2
+  - Other
+  seen_at: PARTNER CONSULTANT - Natural Language Processing (NLP) @ Happiest Minds Technologies (naukri)
+- question: 'Kindly apply in the link to process your profile: https://forms.gle/G9LBjwjcc9jyWp8u6'
+  answer: null
+  options:
+  - Applied
+  - Not applied
+  seen_at: .NET Software Developer @ Nxtwave Disruptive Technologies (naukri)
+- question: Have you scored more than 85% in Class 10th?
+  answer: null
+  options:
+  - 'yes'
+  - 'no'
+  seen_at: Fresher - Golang / C Developer @ Router Architects (naukri)
+- question: Which of the following certifications do you currently hold?
+  answer: null
+  options:
+  - Microsoft Azure Administrator Associate (AZ-104)
+  - Microsoft Azure DevOps Engineer Expert (AZ-400)
+  - Both
+  - None
+  seen_at: Junior Devops Engineer @ Zoftsolutions (naukri)
+- question: Which city and area do you live in right now?
+  answer: null
+  seen_at: Developer Intern (Build + Test) @ Guardian Safety Technologies (naukri)
+- question: Do you have your own laptop or computer that you can use for the internship?
+  answer: null
+  seen_at: Scenario Internship | Remote @ SimForge (linkedin)
+- question: The internship offers a monthly stipend of INR 10,000. Are you comfortable with this?
+  answer: null
+  seen_at: Scenario Internship | Remote @ SimForge (linkedin)
+- question: Where do you want to work?
+  answer: null
+  options:
+  - On-site (Indore or Mumbai)
+  - Remote (India)
+  - Either works for me
+  seen_at: AI Engineering Intern @ Monday Marketing Company (company site)
+- question: Do you have your own mobile phone?
+  answer: null
+  options:
+  - 'Yes'
+  - 'No'
+  seen_at: AI Engineering Intern @ Monday Marketing Company (company site)
+- question: Portfolio or showreel link
+  answer: null
+  seen_at: AI Engineering Intern @ Monday Marketing Company (company site)
+- question: Father/Husband Name
+  answer: null
+  seen_at: AI/ML Intern @ Hajana Technologies (company site)
+- question: Mail Id
+  answer: null
+  seen_at: AI/ML Intern @ Hajana Technologies (company site)
+- question: Job Title
+  answer: null
+  seen_at: AI Developer Intern @ Data Sos Technologies (company site)
+- question: Experience in Month
+  answer: null
+  seen_at: AI Developer Intern @ Data Sos Technologies (company site)
+- question: I have read Carmine's privacy notice and consent to Carmine storing my profile and CV to consider me for future
+    opportunities.
+  answer: null
+  seen_at: AI Discoverability professional @ Carmine Communications (company site)
+- question: Short Description About Your Current Profile
+  answer: null
+  seen_at: Java Developer Fresher @ Automationedge (company site)
+- question: Are you in Bangalore now? If not, do you have any willingness or plan to move to Bangalore? ✱
+  answer: null
+  seen_at: Software Development Engineer - Intern @ CLO Virtual Fashion (company site)
+- question: CLO Virtual Fashion has my consent to retain my data for the purpose of considering me for employment and for
+    up to 2 years thereafter. I understand I may withdraw my consent at any time.
+  answer: null
+  seen_at: Software Development Engineer - Intern @ CLO Virtual Fashion (company site)
+- question: Degree
+  answer: null
+  seen_at: Agentic AI Developer @ Kumaran Systems (company site)
+- question: Field of Study
+  answer: null
+  seen_at: Intern - Software Engineer @ Implyfree (company site)
+- question: Key Skills / Technologies
+  answer: null
+  seen_at: Intern - Software Engineer @ Implyfree (company site)
+- question: Upload Resume
+  answer: null
+  seen_at: Python Developer @ Itc Infotech India (company site)
+- question: 'PAN Number :'
+  answer: null
+  seen_at: Python Developer @ Tata Technologies (company site)
+- question: Can you do vibe coding using AI tools for website development?
+  answer: null
+  options:
+  - 'yes'
+  - 'No'
+  seen_at: Vibe Coder / AI-Augmented Software Engineer / Full Stack Developer @ Independent Recruitment Consultant (freelancer)
+    (naukri)
+- question: What is your age?
+  answer: null
+  seen_at: Forward Deployed Engineer - AI (Full Stack, LLM, Next.js) @ Gagelabs (naukri)
+- question: What Google Cloud Services could you use to deploy an open source LLM? Which would you recommend and why?
+  answer: null
+  seen_at: GCP AI Engineer @ aviato consulting (company site)
+- question: What is your early joining date? please answer as DD/MM/YYYY
+  answer: null
+  seen_at: Python Developer @ BlackRock IT Solutions (linkedin)
+- question: How many months of experience do you have with coding in Java? And what would you rate yourself on 1-10? (e. g.
+    8 months, 5/10 , or "No experience")
+  answer: null
+  seen_at: AI Engineer / Junior AI Engineer For Start-Up @ LRR Technologies (naukri)
+- question: What type of hiring or recruitment have you done?
+  answer: null
+  options:
+  - Campus / Fresher Hiring
+  - Lateral / Experienced Hiring
+  - Leadership / CXO Hiring
+  - Volume / Mass Hiring
+  - Others
+  - Skip
+  seen_at: Sourcing Associate, AI Tools @ Black Turtle (naukri)
+- question: Please choose the degree
+  answer: null
+  options:
+  - High School
+  - GED
+  - Doctorate
+  - Master's
+  - Bachelor's
+  - Associate's
+  - Chartered Accountant
+  - B. Com
+  - M. Com
+  - B. Tech
+  - M. Tech
+  - PGDM
+  - MCA
+  - BCA
+  - Other
+  seen_at: Data Analyst - IMT @ Midland Credit Management India Private Limited (naukri)
+- question: How much will you rate yourself on Agentic AI?
+  answer: null
+  seen_at: Junior AI Engineer | Gurugram | WFO | 0-1 years | Agentic AI @ Intellinet Systems (naukri)
+- question: Tentative Date of Joining
+  answer: null
+  seen_at: Snowflake Cortex SPCS AI Engineer @ InfoCepts (company site)
+- question: I agree that ResearchInn may collect and process my information solely for recruitment purposes.
+  answer: null
+  seen_at: Software Developer @ Researchinn Investment Advisor (company site)
+- question: '* Notice Period'
+  answer: null
+  seen_at: Intern-Engineering (VA) @ Karbon Card (company site)
+- question: How many AI application have you moved to production?
+  answer: null
+  seen_at: AI & DevOps Intern @ Ambilio (linkedin)
+- question: 'Expected yearly salary (CTC) in INR, as a full amount. Example: 350000'
+  answer: null
+  seen_at: Data Science + AI Intern @ Kodo (linkedin)
+- question: Area of Expertise
+  answer: null
+  options:
+  - Sales
+  - Engineer
+  - Support
+  - Operator
+  - Technician
+  - Agent
+  - Institute
+  - Intern
+  seen_at: Intern @ Ranasons (company site)
+- question: Accomplishments
+  answer: null
+  seen_at: Intern @ Ranasons (company site)
+- question: CV Weblink
+  answer: null
+  seen_at: Intern @ Ranasons (company site)
+- question: I agree that the information submitted by me is true to knowledge and provide permission to access and review
+    the data.
+  answer: null
+  seen_at: Intern @ Ranasons (company site)
+- question: Do you have an educational background in Biomedical Engineering, Healthcare, Computer Science, or a related technical
+    field?
+  answer: null
+  seen_at: AI/ML Engineer Healthcare @ Health Data Max (naukri)
+- question: What is the difference between OCR and NLP in medical chart processing?
+  answer: null
+  seen_at: AIML Engineer Healthcare @ Health Data Max (naukri)
+- question: Do you meet the minimum working age for the country you are applying the job for?
+  answer: null
+  options:
+  - 'Yes'
+  - 'No'
+  seen_at: AI Engineer @ Siemens Healthineers (company site)
+- question: Description / Message (Optional)
+  answer: null
+  seen_at: Data Analyst @ S10 Healthcare Solution Ltd. (company site)
